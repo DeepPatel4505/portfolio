@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: #f7f7f4;
+  --surface-elevated: rgba(255, 255, 255, 0.78);
+  --ink: #111111;
+  --muted: #5f6368;
+  --line: #e7e7e4;
+  --accent: #0f766e;
+  --accent-soft: #d1fae5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background-color: #f8f8f6;
+  background-image: 
+    radial-gradient(circle at 15% 10%, rgba(15, 118, 110, 0.1), transparent 30%),
+    radial-gradient(circle at 85% 15%, rgba(251, 191, 36, 0.08), transparent 28%),
+    linear-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+}
+
+.dark body {
+  --surface: #0f1111;
+  --surface-elevated: rgba(18, 22, 22, 0.72);
+  --ink: #f5f6f6;
+  --muted: #a8b0b3;
+  --line: #1f2a2a;
+  --accent: #5eead4;
+  --accent-soft: rgba(20, 83, 74, 0.55);
+  background-color: #0b0d0d;
+  background-image: 
+    radial-gradient(circle at 15% 10%, rgba(45, 212, 191, 0.16), transparent 30%),
+    radial-gradient(circle at 85% 15%, rgba(253, 224, 71, 0.12), transparent 28%),
+    linear-gradient(rgba(20, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+}
+
+.surface-card {
+  border: 1px solid var(--line);
+  background: var(--surface-elevated);
+  backdrop-filter: blur(10px);
+  border-radius: 1.15rem;
+}
+
+.section-shell {
+  border: 1px solid var(--line);
+  background: var(--surface-elevated);
+  backdrop-filter: blur(10px);
+  border-radius: 1.15rem;
+  padding: 1.5rem;
+  box-shadow: 0 1px 8px rgba(15, 23, 42, 0.04);
+}
+
+@media (min-width: 768px) {
+  .section-shell {
+    padding: 2rem;
+  }
+}
+
+.eyebrow {
+  @apply uppercase tracking-[0.2em] text-[11px] font-semibold;
+  color: var(--muted);
+}
+
+.soft-divider {
+  border-color: var(--line);
+}
+
+/* Add smooth scroll for Safari and other browsers that don't support scroll-behavior */
+@media screen and (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Fallback for browsers that don't support scroll-behavior */
+@media screen and (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+} 

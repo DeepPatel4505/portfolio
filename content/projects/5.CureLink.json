@@ -1,0 +1,28 @@
+{
+  "name": "CureLink",
+  "url": "#",
+  "github": {
+    "frontend": "https://github.com/DeepPatel4505/CureLink_Frontend.git",
+    "backend": "https://github.com/DeepPatel4505/CureLink_Backend.git"
+  },
+  "role": "Full Stack Developer",
+  "description": "A healthcare platform enabling patient-doctor interaction, appointment scheduling, and medical data management using a decoupled full-stack architecture.",
+  "thumbnail": "/projects/curelink.png",
+  "status": "Completed",
+  "icon": "mdi:medical-bag",
+  "architecture": "Full Stack (Decoupled)",
+  "techStack": [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "REST APIs",
+    "Database"
+  ],
+  "features": [
+    "Implemented appointment scheduling with time-slot management",
+    "Designed role-based workflows for patients and healthcare providers",
+    "Managed centralized medical data through API-driven architecture",
+    "Ensured scalable frontend-backend communication",
+    "Built modular backend structure for extensibility"
+  ]
+}

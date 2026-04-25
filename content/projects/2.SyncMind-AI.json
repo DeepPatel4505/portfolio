@@ -1,0 +1,78 @@
+{
+  "name": "SyncMind AI",
+  "url": "#",
+  "github": {
+    "main": "https://github.com/DeepPatel4505/syncmindai.git",
+    "original": "https://github.com/Darshanh20/OceanLab_Hacks_SALC"
+  },
+  "role": "Full Stack Developer (Hackathon Project - 48 Hours)",
+  "myRole": "Built RAG pipeline, embeddings (pgvector), and transcription integration.",
+  "description": "A RAG-based meeting intelligence platform that processes conversations and video content to generate summaries, notes, and actionable insights. Built using embeddings, vector search, and LLM integration with real-time transcription and ingestion pipelines.",
+  "summaryBullets": [
+    "Processes audio/video through transcription, embeddings, retrieval, and LLM generation",
+    "Generates summaries, notes, and action plans for meetings",
+    "Supports team-based workspaces with shared meeting intelligence"
+  ],
+  "highlights": [
+    "⚡ Built in 48h",
+    "🧠 RAG + pgvector",
+    "🎙️ Real-time transcription"
+  ],
+  "thumbnail": "/projects/syncmind-ai.png",
+  "status": "Completed",
+  "metaTags": [
+    "Team (3)",
+    "Hackathon (48h)"
+  ],
+  "icon": "mdi:brain",
+  "architecture": "RAG-based AI System",
+  "architectureDetails": {
+    "pipeline": "Audio/Video -> Deepgram -> Text -> Cohere Embeddings -> pgvector -> Groq LLM -> Summary / Notes / Actions",
+    "apiFlow": "Next.js client -> FastAPI AI orchestration -> Supabase/PostgreSQL storage",
+    "services": "Transcription, Embedding/Retrieval, Summarization, Workspace Collaboration"
+  },
+  "techGroups": {
+    "Frontend": [
+      "Next.js"
+    ],
+    "Backend": [
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "AI": [
+      "Cohere API",
+      "Groq API",
+      "pgvector"
+    ],
+    "Infra": [
+      "Supabase"
+    ],
+    "Media": [
+      "Deepgram API",
+      "FFmpeg"
+    ]
+  },
+  "proof": {
+    "caseStudy": "https://github.com/DeepPatel4505/syncmindai.git"
+  },
+  "techStack": [
+    "Next.js",
+    "FastAPI",
+    "PostgreSQL",
+    "Supabase",
+    "pgvector",
+    "Deepgram API",
+    "Cohere API",
+    "Groq API",
+    "FFmpeg"
+  ],
+  "features": [
+    "Implemented RAG pipeline using pgvector for semantic retrieval",
+    "Integrated Deepgram API for real-time and recorded meeting transcription",
+    "Used Cohere for embeddings and Groq LLM for summarization, notes, and action plans",
+    "Built multi-tenant workspace system with team-based collaboration",
+    "Developed YouTube ingestion pipeline using FFmpeg for video processing",
+    "Enabled direct audio recording and processing for meeting analysis",
+    "Designed FastAPI backend for handling AI workflows and data pipelines"
+  ]
+}

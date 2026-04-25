@@ -1,0 +1,25 @@
+{
+  "name": "ExamAce",
+  "url": "#",
+  "github": "https://github.com/DeepPatel4505/ExamAce1.0.git",
+  "role": "Full Stack Developer",
+  "description": "An exam management and preparation system built with Laravel and frontend integration, supporting structured assessments and academic workflows.",
+  "thumbnail": "/projects/exam-ace.png",
+  "status": "Completed",
+  "icon": "mdi:school-outline",
+  "architecture": "Full Stack (Laravel + Frontend)",
+  "techStack": [
+    "PHP",
+    "Laravel",
+    "MySQL",
+    "JavaScript",
+    "MVC Architecture"
+  ],
+  "features": [
+    "Implemented exam and question management system",
+    "Built backend using Laravel MVC architecture",
+    "Managed user and exam data using relational database",
+    "Developed basic performance tracking system",
+    "Structured foundation for academic workflows"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "T20 Match Intelligence System",
+  "url": "#",
+  "github": "https://github.com/YugGandhi/KenaxAI.git",
+  "role": "Developer (Hackathon Team Project - 1st Runner Up)",
+  "description": "A data-driven cricket analytics and prediction system built on 800K+ ball-by-ball records (2005–2026). The system integrates data pipelines, machine learning models, dashboards, and an NL-to-SQL AI interface for advanced match insights.",
+  "thumbnail": "/projects/kenaxai.png",
+  "status": "Completed",
+  "icon": "mdi:chart-line",
+  "architecture": "Data Pipeline + ML + LLM System",
+  "techStack": [
+    "Python",
+    "SQL",
+    "XGBoost",
+    "Random Forest",
+    "Logistic Regression",
+    "Voting Classifier",
+    "Data Warehousing",
+    "Star Schema",
+    "Groq API",
+    "NL to SQL"
+  ],
+  "features": [
+    "Built bronze-to-gold data pipeline processing 800K+ ball-by-ball records",
+    "Designed star schema for efficient analytical querying",
+    "Developed ensemble ML model for pre-match win prediction",
+    "Implemented real-time win probability model using XGBoost",
+    "Created 4 KPI dashboards for match analytics",
+    "Developed NL-to-SQL system for dynamic query generation",
+    "Integrated Groq LLM for contextual explanation of results",
+    "Implemented fallback to web search for failed query execution"
+  ]
+}

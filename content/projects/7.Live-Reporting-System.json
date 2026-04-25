@@ -1,0 +1,23 @@
+{
+  "name": "Live Reporting System",
+  "url": "#",
+  "github": "#",
+  "role": "Frontend Contributor",
+  "description": "A university platform for managing SGPs, internships, exams, and results. Contributed to frontend modules in a production system currently used within a college.",
+  "thumbnail": "/projects/live-reporting.png",
+  "status": "Live",
+  "icon": "mdi:school-outline",
+  "architecture": "Full Stack System",
+  "techStack": [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "PostgreSQL"
+  ],
+  "features": [
+    "Worked on frontend feature development and integration",
+    "Contributed to academic workflow interfaces",
+    "Collaborated on a live production system used by a college",
+    "Supported UI and data handling improvements"
+  ]
+}

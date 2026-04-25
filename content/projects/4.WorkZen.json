@@ -1,0 +1,69 @@
+{
+  "name": "WorkZen HRMS",
+  "url": "#",
+  "github": "https://github.com/krishnapaljadeja/ODOOxAmalthea_CodeCatalyst.git",
+  "role": "Full Stack Developer (Team Project)",
+  "myRole": "Contributed to backend workflows, payroll automation, and API integration.",
+  "achievement": "2nd Place - National Level Hackathon",
+  "description": "A full-stack HRMS platform automating employee management, attendance tracking, leave workflows, payroll processing, and payslip generation with role-based access and cron-based automation.",
+  "summaryBullets": [
+    "Automates HR operations from attendance and leaves to payroll",
+    "Enforces role-based workflows for Admin, HR, Payroll, and Employees",
+    "Delivers payslips and analytics through contract-driven APIs"
+  ],
+  "highlights": [
+    "🥈 National Hackathon",
+    "🧾 Payroll automation",
+    "🔐 Role-based workflows"
+  ],
+  "thumbnail": "/projects/workzen.png",
+  "status": "Completed",
+  "metaTags": [
+    "Team",
+    "🥈 National Hackathon"
+  ],
+  "icon": "mdi:account-group-outline",
+  "architecture": "Full Stack System",
+  "architectureDetails": {
+    "apiFlow": "React dashboard -> Express APIs -> Prisma service layer",
+    "dataFlow": "Attendance/Leave logs -> Payroll engine (cron) -> Payslip generation",
+    "services": "Employee, Attendance, Leave, Payroll, Reporting"
+  },
+  "techGroups": {
+    "Frontend": [
+      "React.js"
+    ],
+    "Backend": [
+      "Node.js",
+      "Express.js",
+      "JWT"
+    ],
+    "Data": [
+      "PostgreSQL",
+      "Prisma ORM"
+    ],
+    "Automation": [
+      "node-cron"
+    ]
+  },
+  "proof": {
+    "caseStudy": "https://github.com/krishnapaljadeja/ODOOxAmalthea_CodeCatalyst.git"
+  },
+  "techStack": [
+    "PostgreSQL",
+    "Prisma ORM",
+    "Express.js",
+    "Node.js",
+    "React.js",
+    "JWT",
+    "node-cron"
+  ],
+  "features": [
+    "Implemented role-based access control for Admin, HR, Payroll, and Employees",
+    "Built attendance tracking and leave approval workflows",
+    "Automated payroll generation using cron-based processing",
+    "Generated downloadable PDF payslips with salary breakdown",
+    "Developed real-time HR analytics dashboard",
+    "Designed contract-driven API integration between frontend and backend"
+  ]
+}

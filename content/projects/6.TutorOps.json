@@ -1,0 +1,28 @@
+{
+  "name": "TutorOps",
+  "url": "#",
+  "github": {
+    "frontend": "https://github.com/DeepPatel4505/TutorOps-frontend.git",
+    "backend": "https://github.com/DeepPatel4505/TutorOps-Backend.git"
+  },
+  "role": "Full Stack Developer",
+  "description": "A tutor management platform designed to streamline scheduling, user workflows, and academic coordination with a scalable architecture.",
+  "thumbnail": "/projects/tutor-ops.png",
+  "status": "In Progress",
+  "icon": "mdi:account-group-outline",
+  "architecture": "Full Stack (Decoupled)",
+  "techStack": [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "REST APIs",
+    "Database"
+  ],
+  "features": [
+    "Role-based system for tutors and students",
+    "Session scheduling and availability management",
+    "API-driven frontend-backend integration",
+    "Centralized academic workflow handling",
+    "Extensible architecture for future enhancements"
+  ]
+}

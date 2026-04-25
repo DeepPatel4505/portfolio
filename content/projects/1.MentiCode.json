@@ -1,0 +1,63 @@
+{
+  "name": "MentiCode",
+  "url": "#",
+  "github": {
+    "frontend": "https://github.com/DeepPatel4505/MentiCode-Frontend.git",
+    "backend": "https://github.com/DeepPatel4505/MentiCode-Backend.git"
+  },
+  "role": "Solo Developer",
+  "myRole": "Built service boundaries, API orchestration, and modular evaluation workflows for long-term scalability.",
+  "description": "A microservices-based coding platform designed for scalable problem solving, modular service management, and extensible evaluation workflows. Built as a primary system design project focusing on service isolation, API orchestration, and scalability.",
+  "summaryBullets": [
+    "Microservices architecture built for independent scaling and deployment",
+    "API orchestration across user, problem, and evaluation domains",
+    "Service-first foundation for future real-time collaboration and execution"
+  ],
+  "highlights": [
+    "⚙️ Microservices",
+    "🧩 Service isolation",
+    "📈 Scalable architecture"
+  ],
+  "thumbnail": "/projects/menticode.png",
+  "status": "In Progress",
+  "metaTags": [
+    "Solo"
+  ],
+  "icon": "mdi:code-braces",
+  "architecture": "Microservices",
+  "architectureDetails": {
+    "apiFlow": "React UI -> API Gateway -> User/Problem/Evaluation services",
+    "dataFlow": "Submission -> Evaluation service -> Feedback store -> Result API",
+    "services": "Auth, Problem Management, Submission, Evaluation, Feedback"
+  },
+  "techGroups": {
+    "Frontend": [
+      "React.js"
+    ],
+    "Backend": [
+      "Node.js",
+      "Express.js",
+      "REST APIs"
+    ],
+    "Architecture": [
+      "Distributed Systems"
+    ]
+  },
+  "proof": {
+    "caseStudy": "https://github.com/DeepPatel4505/MentiCode-Backend.git"
+  },
+  "techStack": [
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "REST APIs",
+    "Distributed Systems"
+  ],
+  "features": [
+    "Designed microservices architecture with independently deployable services",
+    "Implemented API-driven communication between frontend and backend services",
+    "Modular service structure for users, problems, and evaluation workflows",
+    "Scalable backend foundation supporting future real-time collaboration and execution services",
+    "Focus on system design principles including decoupling and service isolation"
+  ]
+}
